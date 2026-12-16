@@ -3,7 +3,7 @@ This project is a simple Python-based automation tool designed to send periodic 
 By utilizing the same technology found in the Image Logger project
 , this bot sends custom payloads to a server-side endpoint, allowing for automated feedback or messaging.
 
-**Key Features**
+**Key Features:**
  Webhook Integration: Uses Discord's official webhook API for sending messages
 .
 Randomized Messages: Selects from a list of common "rep" terms (e.g., legit, fast, trusted).
